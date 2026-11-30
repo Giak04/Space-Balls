@@ -51,10 +51,19 @@ print('Inizio scrittura')
 
 f = open('dati.txt', 'a')
 
-for i in range (0, 10):
+for i in range (0, 1):
+    ser.write(b'\n')
+    time.sleep(2.6)
     ser.write(b'LOOP 1\n')
     time.sleep(2.6)
     risposta = ser.read(100)
+    print(len(risposta))
+    print(risposta[0], risposta[10] + (risposta[11]<<8))
+    print('pressione: ', risposta[8] + (risposta[9]<<8))
+    #risposta = risposta.decode()
+
+
+    
     print(risposta)
     f.write(str(risposta))
     time.sleep(30)
