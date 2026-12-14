@@ -6,4 +6,4 @@ Dentro la cartella Ambiente ci sono le librerie scaricate e l'attivazione dell'a
 Per attivare l'ambiente virtuale aprite il terminale nella cartella della repo e digitate 'source ./Ambiente/bin/activate'
 Così attivate l'ambiente virutale di Python. Per disattivarlo basta digitare 'deactivate'.
 
-controllo push Claudio
+In ScriptCCD inseriamo mano a mano gli script che facciamo per la CCD, ricordate che per farli funzionare dovrete rimetterli nella cartella dove si trova anche il test.py che abbiamo scaricato.
